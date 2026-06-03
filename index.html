@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arosh Gonnade | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<style>
+    /* =========================
+GLOBAL SMOOTH
+========================= */
+
+html{
+scroll-behavior:smooth;
+}
+
+/* =========================
+REVEAL ANIMATION
+========================= */
+
+.reveal{
+opacity:0;
+transform:translateY(60px);
+transition:all 1s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* =========================
+NAV ACTIVE LINK
+========================= */
+
+nav ul li a.active{
+color:#00f0ff;
+font-weight:600;
+}
+
+/* =========================
+HOVER GLOW
+========================= */
+
+.project-box:hover,
+.skill-box:hover,
+.timeline-box:hover,
+.contact-info a:hover{
+box-shadow:0 0 25px rgba(0,240,255,.15);
+}
+
+/* =========================
+BUTTON EFFECT
+========================= */
+
+.btn1:hover,
+.resume-btn:hover,
+.project-box a:hover{
+transform:translateY(-4px);
+box-shadow:0 0 18px rgba(0,240,255,.25);
+}
+
+.btn1,
+.resume-btn,
+.project-box a{
+transition:.3s;
+}
+
+/* =========================
+IMAGE HOVER
+========================= */
+
+.image-box img{
+transition:1s;
+}
+
+.image-box:hover img{
+transform:scale(1.06);
+}
+
+/* =========================
+SECTION GAP
+========================= */
+
+section{
+position:relative;
+z-index:0;
+}
+</style>
+</head>
+<body>
+
+    
+<!-- NAVBAR -->
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="hero-btns">
+
+<a href="./assets/resume/Arosh Resume.pdf" 
+   class="btn3"
+   target="_blank"
+   download>
+Download CV
+</a>
+
+</div>
+</nav>
+
+
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-left">
+
+<div class="tag">🚀 Open To Work</div>
+
+<h1>
+Hi, I'm <span>Arosh</span><br>
+Gonnade
+</h1>
+
+<div class="typing" id="typing"></div>
+
+<p>
+Computer Science Engineering student passionate about building
+premium websites, real-world products, branding strategies,
+and creative digital experiences.
+</p>
+
+<div class="hero-btns">
+<a href="#" class="btn1">View Projects</a>
+<a href="#" class="btn2">Hire Me</a>
+</div>
+
+</div>
+
+
+<div class="hero-right">
+
+<div class="image-box">
+<img src="./assets/MyPhoto.jpeg" alt="Arosh">
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+STATS COUNTER
+========================= -->
+
+<section class="stats">
+
+<div class="stats-grid">
+
+<div class="stat-box">
+<h2 class="counter" data-target="4">4+</h2>
+<p>Projects</p>
+</div>
+
+<div class="stat-box">
+<h2 class="counter" data-target="6">6+</h2>
+<p>Certifications</p>
+</div>
+
+<div class="stat-box">
+<h2 class="counter" data-target="1">1+</h2>
+<p>Internship</p>
+</div>
+
+<div class="stat-box">
+<h2 class="counter" data-target="100">100%</h2>
+<p>Passion</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- =========================
+PHASE 2 = ABOUT SECTION
+========================= -->
+
+<section class="about" id="about">
+
+    <div class="section-head">
+        <span>About Me</span>
+        <h2>Know Who I Am</h2>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="./assets/MyPhoto.jpeg" alt="Arosh">
+        </div>
+
+        <div class="about-content">
+
+            <h3>Arosh Gonnade</h3>
+
+            <p>
+                I am a passionate Computer Science Engineering student from
+                Maharashtra Institute of Technology, Chh. Sambhaji Nagar.
+            </p>
+
+            <p>
+                Skilled in web development, frontend design, branding,
+                content creation and real-world digital solutions.
+            </p>
+
+            <p>
+                I have experience as a Social Media Intern at CodingWorkX
+                and leadership roles in college events.
+            </p>
+
+            <div class="about-info">
+
+                <div>
+                    <span>Name:</span>
+                    <p>Arosh Gonnade</p>
+                </div>
+
+                <div>
+                    <span>Email:</span>
+                    <p>aroshgonnade@gmail.com</p>
+                </div>
+
+                <div>
+                    <span>Location:</span>
+                    <p>Nagpur, India</p>
+                </div>
+
+                <div>
+                    <span>Degree:</span>
+                    <p>B.Tech CSE</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+PHASE 2 = SKILLS SECTION
+========================= -->
+
+<section class="skills" id="skills">
+
+    <div class="section-head">
+        <span>My Skills</span>
+        <h2>What I Do Best</h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-box">
+            <h3>Frontend</h3>
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>JavaScript</p>
+            <p>React.js</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Backend</h3>
+            <p>Node.js</p>
+            <p>Express.js</p>
+            <p>Python</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Database</h3>
+            <p>MongoDB</p>
+            <p>MySQL</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Design</h3>
+            <p>Figma</p>
+            <p>Canva</p>
+            <p>Branding</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Marketing</h3>
+            <p>Instagram Growth</p>
+            <p>Ads Strategy</p>
+            <p>UGC Content</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Other</h3>
+            <p>GitHub</p>
+            <p>Leadership</p>
+            <p>AI Prompting</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+PHASE 3 = PROJECTS SECTION
+========================= -->
+
+<section class="projects" id="projects">
+
+    <div class="section-head">
+        <span>My Work</span>
+        <h2>Featured Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <div class="project-box">
+            <div class="project-no">01</div>
+
+            <h3>Moneywise</h3>
+
+            <p>
+                Zerodha inspired stock trading platform where users can
+                buy and sell company stocks with premium UI.
+            </p>
+
+            <div class="stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+            </div>
+
+            <div class="project-links">
+                <a href="https://your-live-link.com" target="_blank" class="live-btn">
+                    Live Demo
+                </a>
+
+                <a href="https://github.com/Arosh2004" target="_blank" class="github-btn">
+                    GitHub Code
+                </a>
+            </div>
+        </div>
+
+
+        <!-- PROJECT 2 -->
+        <div class="project-box">
+            <div class="project-no">02</div>
+
+            <h3>Adaptive AI Storytelling</h3>
+
+            <p>
+                AI-powered storytelling platform generating personalized
+                stories in multiple languages.
+            </p>
+
+            <div class="stack">
+                <span>AI</span>
+                <span>Web</span>
+                <span>UX</span>
+            </div>
+
+            <div class="project-links">
+                <a href="#" target="_blank" class="live-btn">
+                    Live Demo
+                </a>
+
+                <a href="https://github.com/Arosh2004" target="_blank" class="github-btn">
+                    GitHub Code
+                </a>
+            </div>
+        </div>
+
+
+        <!-- PROJECT 3 -->
+        <div class="project-box">
+            <div class="project-no">03</div>
+
+            <h3>CraveWave</h3>
+
+            <p>
+                Designed interactive food delivery app prototype with
+                restaurant listings, cart and payment flow.
+            </p>
+
+            <div class="stack">
+                <span>Figma</span>
+                <span>UI/UX</span>
+            </div>
+
+            <div class="project-links">
+                <a href="#" target="_blank" class="live-btn">
+                    Live Demo
+                </a>
+
+                <a href="https://github.com/Arosh2004" target="_blank" class="github-btn">
+                    GitHub Code
+                </a>
+            </div>
+        </div>
+
+
+        <!-- PROJECT 4 -->
+        <div class="project-box">
+            <div class="project-no">04</div>
+
+            <h3>Sports Website</h3>
+
+            <p>
+                Front-end lead for sports e-commerce platform featuring
+                merchandise and sports news updates.
+            </p>
+
+            <div class="stack">
+                <span>Frontend</span>
+                <span>React</span>
+            </div>
+
+            <div class="project-links">
+                <a href="#" target="_blank" class="live-btn">
+                    Live Demo
+                </a>
+
+                <a href="https://github.com/Arosh2004" target="_blank" class="github-btn">
+                    GitHub Code
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+PHASE 3 = EXPERIENCE
+========================= -->
+
+<section class="experience" id="experience">
+
+    <div class="section-head">
+        <span>My Journey</span>
+        <h2>Experience</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-box">
+            <span>2025 - Present</span>
+            <h3>Social Media Intern</h3>
+            <p>CodingWorkX</p>
+        </div>
+
+        <div class="timeline-box">
+            <span>2025</span>
+            <h3>Social Media Lead</h3>
+            <p>Technophilia</p>
+        </div>
+
+        <div class="timeline-box">
+            <span>2025</span>
+            <h3>Technical Coordinator</h3>
+            <p>Kalavihangam 2K25</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+CERTIFICATIONS
+========================= -->
+
+<section class="certifications" id="certifications">
+
+<div class="section-head">
+<span>Achievements</span>
+<h2>Certifications</h2>
+</div>
+
+<div class="cert-grid">
+
+<div class="cert-box">
+<h3>Full Stack Developer</h3>
+<p>Professional Certification</p>
+</div>
+
+<div class="cert-box">
+<h3>Mastering Python Skills</h3>
+<p>Industry Grade Training</p>
+</div>
+
+<div class="cert-box">
+<h3>HTML & CSS Bootcamp</h3>
+<p>Frontend Certification</p>
+</div>
+
+<div class="cert-box">
+<h3>RPA Workshop</h3>
+<p>Automation Skills</p>
+</div>
+
+<div class="cert-box">
+<h3>Social Media Analysis</h3>
+<p>Marketing Workshop</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+CO CURRICULAR
+========================= -->
+
+<section class="co-section" id="co">
+
+<div class="section-head">
+<span>Leadership</span>
+<h2>Co-Curricular Activities</h2>
+</div>
+
+<div class="activity-grid">
+
+<div class="activity-box">
+<h3>Social Media Lead</h3>
+<p>Technophilia</p>
+<span>
+Managed brand collaborations and promotional campaigns on LinkedIn & Instagram.
+</span>
+</div>
+
+<div class="activity-box">
+<h3>Technical Coordinator</h3>
+<p>Kalavihangam 2K25</p>
+<span>
+Managed backstage technical operations and event execution.
+</span>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+EXTRA CURRICULAR
+========================= -->
+
+<section class="extra-section" id="extra">
+
+<div class="section-head">
+<span>Personal Growth</span>
+<h2>Extra-Curricular Activities</h2>
+</div>
+
+<div class="activity-grid">
+
+<div class="activity-box">
+<h3>YouTuber</h3>
+<p>Content Creation</p>
+<span>
+Created engaging video content and built audience interaction skills.
+</span>
+</div>
+
+<div class="activity-box">
+<h3>Content Creator</h3>
+<p>Branding & Creativity</p>
+<span>
+Creative ideas, trend understanding, editing and storytelling skills.
+</span>
+</div>
+
+<div class="activity-box">
+<h3>Time Management</h3>
+<p>Personal Skill</p>
+<span>
+Balanced engineering studies, projects and creative work efficiently.
+</span>
+</div>
+
+</div>
+
+</section>
+<!-- =========================
+PHASE 4 = CONTACT SECTION
+========================= -->
+
+<section class="contact" id="contact">
+
+    <div class="section-head">
+        <span>Get In Touch</span>
+        <h2>Let's Work Together</h2>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <div class="contact-card">
+
+            <h3>Have Any Project Idea?</h3>
+
+            <p>
+                I'm available for freelance work, internships,
+                collaborations and exciting opportunities.
+            </p>
+
+            <div class="contact-info">
+
+                <a href="mailto:aroshgonnade@gmail.com">
+                    📧 aroshgonnade@gmail.com
+                </a>
+
+                <a href="tel:+919373873685">
+                    📱 +91 9373873685
+                </a>
+
+                <a href="https://github.com/Arosh2004" target="_blank">
+                    💻 GitHub
+                </a>
+
+                <a href="https://linkedin.com/in/aroshgonnade" target="_blank">
+                    🔗 LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+  <!-- RIGHT SIDE -->
+<div class="contact-right">
+
+<form action="https://api.web3forms.com/submit" method="POST">
+
+<input type="hidden" name="access_key" value="3aebc20b-aeb8-4623-9baf-d189413a5152">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+
+<button type="submit">Send Message 🚀</button>
+
+</form>
+
+</div>
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+FOOTER
+========================= -->
+
+<footer>
+
+    <h3>Arosh Gonnade</h3>
+
+    <p>
+        Computer Science Engineer • Developer • Creator
+    </p>
+
+    <span>
+        © 2026 All Rights Reserved
+    </span>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
